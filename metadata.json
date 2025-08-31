@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Transcript Visualizer",
+  "description": "Generates a visual storyboard from a YouTube video transcript by breaking it down into scenes and creating an AI-generated image for each one.",
+  "requestFramePermissions": []
+}
